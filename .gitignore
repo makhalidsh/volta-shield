@@ -30,6 +30,7 @@ Thumbs.db
 *.sln
 *.sw?
 
-# Caches
+# Caches / platform metadata
 .vite/
 .cache/
+.vercel/
